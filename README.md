@@ -19,8 +19,7 @@
 ## ساخت APK
 از Android Studio: Build > Build Bundle(s) / APK(s) > Build APK(s)
 
-یا در ترمینال:
-`./gradlew assembleDebug`
+پس از اجرای workflow در GitHub Actions، فایل APK به‌صورت artifact با نام `instaplus-debug-apk` در دسترس خواهد بود. در محیطی که Gradle 8.9 و Android SDK نصب است نیز می‌توان دستور `gradle assembleDebug` را اجرا کرد.
 
 خروجی معمولاً در مسیر `app/build/outputs/apk/debug/app-debug.apk` قرار می‌گیرد.
 
