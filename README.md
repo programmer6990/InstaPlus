@@ -1,32 +1,20 @@
 # InstaPlus
 
-نسخه آغازین رابط کاربری اندروید با Kotlin و Jetpack Compose.
+Independent Android client-style starter built with Kotlin and Jetpack Compose.
 
-## وضعیت فعلی
-- پوسته تاریک و روشن با رنگ اصلی بنفش
-- نوار ناوبری پایین
-- صفحه خانه و فید نمایشی
-- ردیف استوری نمایشی
-- صفحات اولیه جستجو، ریلز، فعالیت و پروفایل
+## Included
+- Instagram-inspired feed and story strip, search and reels placeholders, profile/settings.
+- Purple visual identity and light/dark theme.
+- Direct downloads of public HTTP(S) file URLs through Android DownloadManager into the public Downloads folder.
+- No Instagram login, private API, scraping, access-control bypass, story-view manipulation, or ad-removal claims.
 
-## باز کردن پروژه
-1. Android Studio را نصب کنید.
-2. این مخزن را Clone کنید یا از گزینه Code > Download ZIP استفاده کنید.
-3. پوشه پروژه را در Android Studio باز کنید.
-4. اجازه دهید Gradle Sync انجام شود.
-5. یک دستگاه اندرویدی یا Emulator انتخاب و Run کنید.
+## Build
+Open in Android Studio with JDK 17 and sync Gradle. Run `gradle assembleDebug` (Gradle 8.9).
+APK output: `app/build/outputs/apk/debug/app-debug.apk`.
 
-## ساخت APK
-از Android Studio: Build > Build Bundle(s) / APK(s) > Build APK(s)
+GitHub Actions builds the debug APK on pushes, pull requests and manual dispatch, then uploads it as an artifact.
 
-پس از اجرای workflow در GitHub Actions، فایل APK به‌صورت artifact با نام `instaplus-debug-apk` در دسترس خواهد بود. در محیطی که Gradle 8.9 و Android SDK نصب است نیز می‌توان دستور `gradle assembleDebug` را اجرا کرد.
+## Not yet implemented
+Live Instagram feed/login, Instagram story/reel downloading, unseen-story mode, ad removal, persistent download history, and release signing. These require permitted APIs, provider authorization, or owner-supplied signing credentials.
 
-خروجی معمولاً در مسیر `app/build/outputs/apk/debug/app-debug.apk` قرار می‌گیرد.
-
-## محدودیت‌های مهم
-این پروژه فعلاً یک پوسته/نمونه اولیه قابل اجراست و به حساب اینستاگرام متصل نیست.
-دسترسی به فید، پیام‌ها، استوری‌ها، وضعیت Seen، حذف تبلیغات و دانلود محتوای اینستاگرام
-از طریق API عمومی تضمین نمی‌شود. این قابلیت‌ها نباید با دور زدن احراز هویت،
-استخراج اطلاعات خصوصی یا نقض کنترل‌های دسترسی پیاده‌سازی شوند.
-برای اتصال واقعی باید از APIها و مجوزهای رسمی و قابل استفاده متا، یا منابع محتوایی
-که کاربر مجاز به دریافت آن‌هاست استفاده شود.
+InstaPlus is independent and is not affiliated with or endorsed by Meta or Instagram.
